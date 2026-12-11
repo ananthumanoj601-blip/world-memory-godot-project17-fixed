@@ -8,7 +8,7 @@ command line, so Godot can register the class_name scripts.
 
 ## Web export
 - Open the project with Godot 4.7.2 or newer and install its matching export templates.
-- Select the "Web" preset and export to `web/index.html`, or run `godot --headless --export-release "Web" web/index.html` from this folder.
+- Select the "Web" preset and export to `web/index.html`, or create a `web` folder and run `godot --headless --export-release "Web" web/index.html` from this folder.
 - Serve the `web` directory over HTTP (not `file://`). GitHub Pages deployment is automated on pushes to `main` and the HTML-export branch.
 
 ## Controls

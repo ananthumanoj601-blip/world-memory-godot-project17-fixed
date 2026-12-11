@@ -35,7 +35,9 @@ jobs:
 
       - name: Export Web build
         working-directory: godot-source/world_memory
-        run: godot --headless --export-release "Web" web/index.html
+        run: |
+          mkdir -p web
+          godot --headless --export-release "Web" web/index.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
