@@ -7,6 +7,7 @@ on:
       - ananthumanoj601-blip-godot-html-export
     paths:
       - "godot-source/world_memory/**"
+      - "public/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -38,6 +39,9 @@ jobs:
         run: |
           mkdir -p web
           godot --headless --export-release "Web" web/index.html
+
+      - name: Add standalone HTML page
+        run: cp public/last-staircase.html godot-source/world_memory/web/last-staircase.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
